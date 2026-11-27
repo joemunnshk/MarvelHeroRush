@@ -49,7 +49,9 @@ export interface CardSet {
 }
 
 export const cards = rawCards as Card[]
-export const sets = [...(rawSets as CardSet[]), ...(rawManualSets as CardSet[])].sort(
+const officialCodes = new Set((rawSets as CardSet[]).map((s) => s.code))
+// A hand-made placeholder (e.g. an announced set) gives way once the official list has that code.
+export const sets = [...(rawSets as CardSet[]), ...(rawManualSets as CardSet[]).filter((s) => !officialCodes.has(s.code))].sort(
   // Undated hand-made groupings go last.
   (a, b) => (a.releaseDate || '9999').localeCompare(b.releaseDate || '9999'),
 )

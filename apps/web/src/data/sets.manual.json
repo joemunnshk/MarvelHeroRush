@@ -14,17 +14,38 @@
     "note": "Not an official product code. Prize cards from the Shenzhen Regional Open, 1 Nov 2026."
   },
   {
-    "code": "HKCC26",
-    "name": "Comic Con 2026 promos",
-    "category": "event",
-    "releaseDate": "",
-    "note": "Not an official product code. Card Fun's 2026 Comic Con promo Rush Points, numbered HKCC-xxx; some were sold in GEA-graded slabs. Release date and the full checklist are unconfirmed."
-  },
-  {
     "code": "OFFL",
     "name": "offLINE collaboration",
     "category": "event",
     "releaseDate": "",
     "note": "Not an official product code. A promo card from a collaboration with offLINE zine. Date unconfirmed."
+  },
+  {
+    "code": "HKCC26",
+    "name": "Hong Kong Comic Con 2026 · GEA blind packs",
+    "category": "event",
+    "releaseDate": "2026-05-29",
+    "note": "Not an official product code. Rush Points numbered HKCC-xxx, sold graded in event-exclusive GEA slabs from blind packs at Hong Kong Comic Con (29–31 May 2026). Some numbers also come as serial-numbered Limited 50 prints. GEA has not published a checklist, so this lists only the prints seen so far."
+  },
+  {
+    "code": "DOOM26",
+    "name": "Avengers: Doomsday cinema promos",
+    "category": "event",
+    "releaseDate": "2026-12-16",
+    "note": "Not an official product code. 「Path to Revenge」Doctor Doom, one version per cinema chain, 16 Dec 2026 – 3 Jan 2027."
+  },
+  {
+    "code": "CR26",
+    "name": "Chaos Revival convention promos",
+    "category": "event",
+    "releaseDate": "2026-12-05",
+    "note": "Not an official product code. 「Chaos Revival」Scarlet Witch, one version per convention, Dec 2026 – Jan 2027."
+  },
+  {
+    "code": "BP02",
+    "name": "Doomsday",
+    "category": "supplement",
+    "releaseDate": "",
+    "note": "Announced second booster set. Retailers list release dates from 16 Dec 2026 to 15 Jan 2027 and disagree on the card count. No cards revealed yet; `npm run sync` will replace this entry once Card Fun publishes it."
   }
 ]

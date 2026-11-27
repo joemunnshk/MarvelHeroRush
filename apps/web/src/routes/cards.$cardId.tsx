@@ -1,6 +1,6 @@
 import { createFileRoute, Link, notFound, useNavigate } from '@tanstack/react-router'
 import { useEffect } from 'react'
-import { cards, getSet, imageUrl, printsOf, cardTypeLabel, isRushPoint, cardNumber, SET_CATEGORY_LABELS, formatDate } from '../lib/cards'
+import { cards, getSet, imageUrl, printsOf, cardTypeLabel, isRushPoint, cardNumber, SET_CATEGORY_LABELS, formatDate, type Card } from '../lib/cards'
 
 export const Route = createFileRoute('/cards/$cardId')({
   loader: ({ params }) => {
@@ -129,14 +129,14 @@ function CardPage() {
           <nav className="pager">
             {prev ? (
               <Link to="/cards/$cardId" params={{ cardId: prev.id }}>
-                ← {prev.cardNo} {prev.rarity}
+                ← {pagerLabel(prev)}
               </Link>
             ) : (
               <span />
             )}
             {next && (
               <Link to="/cards/$cardId" params={{ cardId: next.id }}>
-                {next.cardNo} {next.rarity} →
+                {pagerLabel(next)} →
               </Link>
             )}
           </nav>
@@ -144,4 +144,8 @@ function CardPage() {
       </div>
     </article>
   )
+}
+
+function pagerLabel(c: Card): string {
+  return c.cardNo ? `${c.cardNo} ${c.rarity}`.trim() : c.name
 }

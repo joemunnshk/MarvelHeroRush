@@ -16261,164 +16261,6 @@
     ]
   },
   {
-    "id": "hkcc-004-mr",
-    "cardNo": "HKCC-004",
-    "set": "HKCC26",
-    "name": "Iron Man vs Captain America Rush Point",
-    "title": "",
-    "character": "Rush Point",
-    "rarity": "MR",
-    "cardType": "impact",
-    "color": "",
-    "level": null,
-    "power": null,
-    "attackRange": null,
-    "traits": [],
-    "effect": "",
-    "image": "",
-    "source": "manual",
-    "notes": "Comic Con promo Rush Point, limited to 50 serial-numbered copies. The GEA slab label reads “MR | Limited 50 | HKCC-004”. Iron Man and Captain America clash in the art.",
-    "sources": [
-      {
-        "label": "Carousell HK listing — HKCC-004, -010, -011, -013, -016 lot",
-        "url": "https://www.carousell.com.hk/p/marvel-rush-point-card-1475285542/"
-      }
-    ]
-  },
-  {
-    "id": "hkcc-010",
-    "cardNo": "HKCC-010",
-    "set": "HKCC26",
-    "name": "Avengers Rush Point",
-    "title": "",
-    "character": "Rush Point",
-    "rarity": "",
-    "cardType": "impact",
-    "color": "",
-    "level": null,
-    "power": null,
-    "attackRange": null,
-    "traits": [],
-    "effect": "",
-    "image": "",
-    "source": "manual",
-    "notes": "Comic Con promo Rush Point, limited to 50 serial-numbered copies. The seller describes it as “Avengers Limited”. Rarity and exact art unconfirmed.",
-    "sources": [
-      {
-        "label": "Carousell HK listing — HKCC-004, -010, -011, -013, -016 lot",
-        "url": "https://www.carousell.com.hk/p/marvel-rush-point-card-1475285542/"
-      }
-    ]
-  },
-  {
-    "id": "hkcc-011",
-    "cardNo": "HKCC-011",
-    "set": "HKCC26",
-    "name": "Comic Con promo Rush Point #011",
-    "title": "",
-    "character": "Rush Point",
-    "rarity": "",
-    "cardType": "impact",
-    "color": "",
-    "level": null,
-    "power": null,
-    "attackRange": null,
-    "traits": [],
-    "effect": "",
-    "image": "",
-    "source": "manual",
-    "notes": "Known only from its number in a seller's lot. Subject and rarity unconfirmed.",
-    "sources": [
-      {
-        "label": "Carousell HK listing — HKCC-004, -010, -011, -013, -016 lot",
-        "url": "https://www.carousell.com.hk/p/marvel-rush-point-card-1475285542/"
-      }
-    ]
-  },
-  {
-    "id": "hkcc-012-c",
-    "cardNo": "HKCC-012",
-    "set": "HKCC26",
-    "name": "Black Panther Rush Point",
-    "title": "",
-    "character": "Rush Point",
-    "rarity": "C",
-    "cardType": "impact",
-    "color": "",
-    "level": null,
-    "power": null,
-    "attackRange": null,
-    "traits": [],
-    "effect": "",
-    "image": "",
-    "source": "manual",
-    "notes": "Comic Con promo Rush Point, full-foil. The GEA slab label confirms “C | HKCC-012”. The art shows Black Panther with a second, white-haired character; the seller names it 黑豹 (Black Panther).",
-    "sources": [
-      {
-        "label": "Carousell HK listing — GEA-slabbed HKCC-012 (label reads “2026 Card Fun Marvel TCG Herorush Comic Con Promo Card · Rush Point · C | HKCC-012”)",
-        "url": "https://www.carousell.com.hk/p/marvel-gea-card-hero-rush-comic-con-promo-card-1440753606/"
-      },
-      {
-        "label": "Carousell HK listing — “Comic Con … 全閃 Promo Card 黑豹 012”",
-        "url": "https://www.carousell.com.hk/p/%E6%94%BE-comic-con-marvel-tcg-hero-rush-%E5%85%A8%E9%96%83-promo-card-%E9%BB%91%E8%B1%B9-012-1443983233/"
-      }
-    ]
-  },
-  {
-    "id": "hkcc-013-c",
-    "cardNo": "HKCC-013",
-    "set": "HKCC26",
-    "name": "Ant-Man & Wasp Rush Point",
-    "title": "",
-    "character": "Rush Point",
-    "rarity": "C",
-    "cardType": "impact",
-    "color": "",
-    "level": null,
-    "power": null,
-    "attackRange": null,
-    "traits": [],
-    "effect": "",
-    "image": "",
-    "source": "manual",
-    "notes": "Comic Con promo Rush Point. The GEA slab label reads “C | HKCC-013”.",
-    "sources": [
-      {
-        "label": "Carousell HK listing — GEA 9 HKCC-013 Ant-Man & Wasp",
-        "url": "https://www.carousell.com.hk/p/2026-comic-con-gea-marvel-rush-point-013-antman-wasp-1446899933/"
-      },
-      {
-        "label": "Carousell HK listing — HKCC-004, -010, -011, -013, -016 lot",
-        "url": "https://www.carousell.com.hk/p/marvel-rush-point-card-1475285542/"
-      }
-    ]
-  },
-  {
-    "id": "hkcc-016",
-    "cardNo": "HKCC-016",
-    "set": "HKCC26",
-    "name": "Comic Con promo Rush Point #016",
-    "title": "",
-    "character": "Rush Point",
-    "rarity": "",
-    "cardType": "impact",
-    "color": "",
-    "level": null,
-    "power": null,
-    "attackRange": null,
-    "traits": [],
-    "effect": "",
-    "image": "",
-    "source": "manual",
-    "notes": "Known only from its number in a seller's lot. Subject and rarity unconfirmed. Numbers 001–016 suggest a set of at least 16.",
-    "sources": [
-      {
-        "label": "Carousell HK listing — HKCC-004, -010, -011, -013, -016 lot",
-        "url": "https://www.carousell.com.hk/p/marvel-rush-point-card-1475285542/"
-      }
-    ]
-  },
-  {
     "id": "offl-001-tr",
     "cardNo": "OFFL-001",
     "set": "OFFL",
@@ -16440,6 +16282,598 @@
       {
         "label": "Carousell HK listing — offLINE × Marvel Hero Rush Spider-Man (OFFL-001 TR)",
         "url": "https://www.carousell.com.hk/p/offline-%C3%97-marvel-hero-rush-spider-man-%E8%9C%98%E8%9B%9B%E4%BF%A0-%E9%99%90%E5%AE%9A%E5%8D%A1-1475024034/"
+      }
+    ]
+  },
+  {
+    "id": "hkcc-001-sec-l50",
+    "cardNo": "HKCC-001",
+    "set": "HKCC26",
+    "name": "Mighty Thor vs Angela Rush Point",
+    "title": "",
+    "character": "Rush Point",
+    "rarity": "SEC",
+    "cardType": "impact",
+    "color": "",
+    "level": null,
+    "power": null,
+    "attackRange": null,
+    "traits": [],
+    "effect": "",
+    "image": "",
+    "source": "manual",
+    "notes": "Hong Kong Comic Con 2026 blind-pack Rush Point showing The Mighty Thor and Angela, with their names in foil script. One of 50 serial-numbered copies; the limited prints are separate from the regular ones. No regular (unnumbered) copy has been seen.",
+    "sources": [
+      {
+        "label": "Carousell HK — HKCC-001 slab label “SEC | Limited 50 | HKCC-001”, 45/50",
+        "url": "https://www.carousell.com.hk/p/marvel-tcg-%E8%8B%B1%E9%9B%84%E8%A1%9D%E5%88%BA-%E9%96%83%E5%8D%A1-rush-point-1441581231/"
+      },
+      {
+        "label": "Carousell HK — HKCC-001 Mighty Thor vs Angela",
+        "url": "https://www.carousell.com.hk/p/marvel-2026-card-fun-marvel-tcg-herorush-comic-con-promo-card-booster-pack-english-1471822990/"
+      },
+      {
+        "label": "Carousell HK — seller's HKCC lot: 001 (27/50), 011 & 016 Fantastic Four, 012 Black Panther",
+        "url": "https://www.carousell.com.hk/p/marvel-tcg-gea-herorush-comic-con-2026-promo-cards-rush-point-collectors-hkcc-1441611092/"
+      },
+      {
+        "label": "GEA (@grading11) — HKCC 2026 Marvel HeroRush graded blind packs, 29–31 May 2026",
+        "url": "https://www.instagram.com/reel/DYgPIayTdlM/"
+      }
+    ]
+  },
+  {
+    "id": "hkcc-004-mr",
+    "cardNo": "HKCC-004",
+    "set": "HKCC26",
+    "name": "Iron Man vs Captain America Rush Point",
+    "title": "",
+    "character": "Rush Point",
+    "rarity": "MR",
+    "cardType": "impact",
+    "color": "",
+    "level": null,
+    "power": null,
+    "attackRange": null,
+    "traits": [],
+    "effect": "",
+    "image": "",
+    "source": "manual",
+    "notes": "Hong Kong Comic Con 2026 blind-pack Rush Point showing Iron Man and Captain America clashing. Regular print, with no serial number.",
+    "sources": [
+      {
+        "label": "Carousell HK — HKCC-004 slab label “MR | HKCC-004” (no serial)",
+        "url": "https://www.carousell.com.hk/p/%E6%8F%9B-001-002-marvel-tcg-herorush-%E9%96%83%E5%8D%A1-rush-point-mr-gea-1441496285/"
+      },
+      {
+        "label": "GEA (@grading11) — HKCC 2026 Marvel HeroRush graded blind packs, 29–31 May 2026",
+        "url": "https://www.instagram.com/reel/DYgPIayTdlM/"
+      }
+    ]
+  },
+  {
+    "id": "hkcc-004-mr-l50",
+    "cardNo": "HKCC-004",
+    "set": "HKCC26",
+    "name": "Iron Man vs Captain America Rush Point (Limited 50)",
+    "title": "",
+    "character": "Rush Point",
+    "rarity": "MR",
+    "cardType": "impact",
+    "color": "",
+    "level": null,
+    "power": null,
+    "attackRange": null,
+    "traits": [],
+    "effect": "",
+    "image": "",
+    "source": "manual",
+    "notes": "Serial-numbered version of HKCC-004. One of 50 serial-numbered copies; the limited prints are separate from the regular ones.",
+    "sources": [
+      {
+        "label": "Carousell HK — HKCC-004 slab label “MR | Limited 50 | HKCC-004”, 25/50; also lists 010 (45/50), 011, 013, 016",
+        "url": "https://www.carousell.com.hk/p/marvel-rush-point-card-1475285542/"
+      },
+      {
+        "label": "GEA (@grading11) — HKCC 2026 Marvel HeroRush graded blind packs, 29–31 May 2026",
+        "url": "https://www.instagram.com/reel/DYgPIayTdlM/"
+      }
+    ]
+  },
+  {
+    "id": "hkcc-009-c-l50",
+    "cardNo": "HKCC-009",
+    "set": "HKCC26",
+    "name": "Captain America & Black Widow Rush Point (Limited 50)",
+    "title": "",
+    "character": "Rush Point",
+    "rarity": "C",
+    "cardType": "impact",
+    "color": "",
+    "level": null,
+    "power": null,
+    "attackRange": null,
+    "traits": [],
+    "effect": "",
+    "image": "",
+    "source": "manual",
+    "notes": "Hong Kong Comic Con 2026 blind-pack Rush Point showing Captain America (Winter Soldier-era stealth suit) and Black Widow. One of 50 serial-numbered copies; the limited prints are separate from the regular ones.",
+    "sources": [
+      {
+        "label": "Carousell HK — HKCC-009 slab label “C | Limited 50 | HKCC-009”, 39/50, GEA 9",
+        "url": "https://www.carousell.com.hk/p/marvel-herorush-tcg-rush-point-promo-card-39-50-hkcc-009-gem-mint-9-1455209619/"
+      },
+      {
+        "label": "GEA (@grading11) — HKCC 2026 Marvel HeroRush graded blind packs, 29–31 May 2026",
+        "url": "https://www.instagram.com/reel/DYgPIayTdlM/"
+      }
+    ]
+  },
+  {
+    "id": "hkcc-010-l50",
+    "cardNo": "HKCC-010",
+    "set": "HKCC26",
+    "name": "Avengers Rush Point (Limited 50)",
+    "title": "",
+    "character": "Rush Point",
+    "rarity": "",
+    "cardType": "impact",
+    "color": "",
+    "level": null,
+    "power": null,
+    "attackRange": null,
+    "traits": [],
+    "effect": "",
+    "image": "",
+    "source": "manual",
+    "notes": "Serial-numbered (/50). A seller lists it as “HKCC-010 Avengers Limited 45/50”. The art and rarity haven't been seen.",
+    "sources": [
+      {
+        "label": "Carousell HK — HKCC-004 slab label “MR | Limited 50 | HKCC-004”, 25/50; also lists 010 (45/50), 011, 013, 016",
+        "url": "https://www.carousell.com.hk/p/marvel-rush-point-card-1475285542/"
+      },
+      {
+        "label": "GEA (@grading11) — HKCC 2026 Marvel HeroRush graded blind packs, 29–31 May 2026",
+        "url": "https://www.instagram.com/reel/DYgPIayTdlM/"
+      }
+    ]
+  },
+  {
+    "id": "hkcc-011",
+    "cardNo": "HKCC-011",
+    "set": "HKCC26",
+    "name": "Fantastic Four Rush Point",
+    "title": "",
+    "character": "Rush Point",
+    "rarity": "",
+    "cardType": "impact",
+    "color": "",
+    "level": null,
+    "power": null,
+    "attackRange": null,
+    "traits": [],
+    "effect": "",
+    "image": "",
+    "source": "manual",
+    "notes": "Hong Kong Comic Con 2026 blind-pack Rush Point. A seller names it Fantastic Four, and it's one of two Fantastic Four designs in the series (see HKCC-016). Rarity unconfirmed.",
+    "sources": [
+      {
+        "label": "Carousell HK — seller's HKCC lot: 001 (27/50), 011 & 016 Fantastic Four, 012 Black Panther",
+        "url": "https://www.carousell.com.hk/p/marvel-tcg-gea-herorush-comic-con-2026-promo-cards-rush-point-collectors-hkcc-1441611092/"
+      },
+      {
+        "label": "GEA (@grading11) — HKCC 2026 Marvel HeroRush graded blind packs, 29–31 May 2026",
+        "url": "https://www.instagram.com/reel/DYgPIayTdlM/"
+      }
+    ]
+  },
+  {
+    "id": "hkcc-012-c",
+    "cardNo": "HKCC-012",
+    "set": "HKCC26",
+    "name": "Black Panther & Storm Rush Point",
+    "title": "",
+    "character": "Rush Point",
+    "rarity": "C",
+    "cardType": "impact",
+    "color": "",
+    "level": null,
+    "power": null,
+    "attackRange": null,
+    "traits": [],
+    "effect": "",
+    "image": "",
+    "source": "manual",
+    "notes": "Hong Kong Comic Con 2026 blind-pack Rush Point, full-foil, showing Black Panther and Storm.",
+    "sources": [
+      {
+        "label": "Carousell HK — HKCC-012 slab label “C | HKCC-012”",
+        "url": "https://www.carousell.com.hk/p/marvel-gea-card-hero-rush-comic-con-promo-card-1440753606/"
+      },
+      {
+        "label": "Carousell HK — HKCC-012 Black Panther & Storm",
+        "url": "https://www.carousell.com.hk/p/marvel-tcg-herorush-%E9%96%83%E5%8D%A1-rush-point-1443214625/"
+      },
+      {
+        "label": "Carousell HK — seller's HKCC lot: 001 (27/50), 011 & 016 Fantastic Four, 012 Black Panther",
+        "url": "https://www.carousell.com.hk/p/marvel-tcg-gea-herorush-comic-con-2026-promo-cards-rush-point-collectors-hkcc-1441611092/"
+      },
+      {
+        "label": "GEA (@grading11) — HKCC 2026 Marvel HeroRush graded blind packs, 29–31 May 2026",
+        "url": "https://www.instagram.com/reel/DYgPIayTdlM/"
+      }
+    ]
+  },
+  {
+    "id": "hkcc-013-c",
+    "cardNo": "HKCC-013",
+    "set": "HKCC26",
+    "name": "Ant-Man & Wasp Rush Point",
+    "title": "",
+    "character": "Rush Point",
+    "rarity": "C",
+    "cardType": "impact",
+    "color": "",
+    "level": null,
+    "power": null,
+    "attackRange": null,
+    "traits": [],
+    "effect": "",
+    "image": "",
+    "source": "manual",
+    "notes": "Hong Kong Comic Con 2026 blind-pack Rush Point.",
+    "sources": [
+      {
+        "label": "Carousell HK — HKCC-013 slab label “C | HKCC-013”, GEA 9",
+        "url": "https://www.carousell.com.hk/p/2026-comic-con-gea-marvel-rush-point-013-antman-wasp-1446899933/"
+      },
+      {
+        "label": "Carousell HK — HKCC-004 slab label “MR | Limited 50 | HKCC-004”, 25/50; also lists 010 (45/50), 011, 013, 016",
+        "url": "https://www.carousell.com.hk/p/marvel-rush-point-card-1475285542/"
+      },
+      {
+        "label": "GEA (@grading11) — HKCC 2026 Marvel HeroRush graded blind packs, 29–31 May 2026",
+        "url": "https://www.instagram.com/reel/DYgPIayTdlM/"
+      }
+    ]
+  },
+  {
+    "id": "hkcc-016-c",
+    "cardNo": "HKCC-016",
+    "set": "HKCC26",
+    "name": "Fantastic Four Rush Point",
+    "title": "",
+    "character": "Rush Point",
+    "rarity": "C",
+    "cardType": "impact",
+    "color": "",
+    "level": null,
+    "power": null,
+    "attackRange": null,
+    "traits": [],
+    "effect": "",
+    "image": "",
+    "source": "manual",
+    "notes": "Hong Kong Comic Con 2026 blind-pack Rush Point showing the Fantastic Four, with a giant face behind them.",
+    "sources": [
+      {
+        "label": "Carousell HK — HKCC-016 slab label “C | HKCC-016”",
+        "url": "https://www.carousell.com.hk/p/marvel-tcg-%E8%8B%B1%E9%9B%84%E5%8D%A1-%E9%96%83%E5%8D%A1-2026-%E6%BC%AB%E7%95%AB%E5%B1%95%E9%99%90%E5%AE%9A-1443214431/"
+      },
+      {
+        "label": "Carousell HK — seller's HKCC lot: 001 (27/50), 011 & 016 Fantastic Four, 012 Black Panther",
+        "url": "https://www.carousell.com.hk/p/marvel-tcg-gea-herorush-comic-con-2026-promo-cards-rush-point-collectors-hkcc-1441611092/"
+      },
+      {
+        "label": "GEA (@grading11) — HKCC 2026 Marvel HeroRush graded blind packs, 29–31 May 2026",
+        "url": "https://www.instagram.com/reel/DYgPIayTdlM/"
+      }
+    ]
+  },
+  {
+    "id": "doom26-path-to-revenge-broadway",
+    "cardNo": "",
+    "set": "DOOM26",
+    "name": "「Path to Revenge」Doctor Doom",
+    "title": "Path to Revenge",
+    "character": "Doctor Doom",
+    "rarity": "",
+    "cardType": "character",
+    "color": "",
+    "level": 5,
+    "power": 2000,
+    "attackRange": 3,
+    "traits": [],
+    "effect": "",
+    "image": "",
+    "source": "manual",
+    "notes": "Broadway Cinemas (Hong Kong) version, carrying the cinema's logo. Sold in promotional bundles at selected cinemas, 16 Dec 2026 – 3 Jan 2027, while stocks last. Also awarded to the champion and finalist of the SD05 & SD06 Limited Event. The card number and rarity can't be read in the reveal image.",
+    "sources": [
+      {
+        "label": "@marvelherorush.asia — Avengers: Doomsday cinema promo card (24 Nov 2026)",
+        "url": "https://www.instagram.com/p/DgJoKg1INw1/"
+      },
+      {
+        "label": "@marvelherorush.asia — SD05 & SD06 Limited Event, Doom promo as prize (25 Nov 2026)",
+        "url": "https://www.instagram.com/p/DgKy_c3INBp/"
+      }
+    ]
+  },
+  {
+    "id": "doom26-path-to-revenge-golden-village",
+    "cardNo": "",
+    "set": "DOOM26",
+    "name": "「Path to Revenge」Doctor Doom",
+    "title": "Path to Revenge",
+    "character": "Doctor Doom",
+    "rarity": "",
+    "cardType": "character",
+    "color": "",
+    "level": 5,
+    "power": 2000,
+    "attackRange": 3,
+    "traits": [],
+    "effect": "",
+    "image": "",
+    "source": "manual",
+    "notes": "Golden Village Cinemas (Singapore) version, carrying the cinema's logo. Sold in promotional bundles at selected cinemas, 16 Dec 2026 – 3 Jan 2027, while stocks last. Also awarded to the champion and finalist of the SD05 & SD06 Limited Event. The card number and rarity can't be read in the reveal image.",
+    "sources": [
+      {
+        "label": "@marvelherorush.asia — Avengers: Doomsday cinema promo card (24 Nov 2026)",
+        "url": "https://www.instagram.com/p/DgJoKg1INw1/"
+      },
+      {
+        "label": "@marvelherorush.asia — SD05 & SD06 Limited Event, Doom promo as prize (25 Nov 2026)",
+        "url": "https://www.instagram.com/p/DgKy_c3INBp/"
+      }
+    ]
+  },
+  {
+    "id": "doom26-path-to-revenge-gsc",
+    "cardNo": "",
+    "set": "DOOM26",
+    "name": "「Path to Revenge」Doctor Doom",
+    "title": "Path to Revenge",
+    "character": "Doctor Doom",
+    "rarity": "",
+    "cardType": "character",
+    "color": "",
+    "level": 5,
+    "power": 2000,
+    "attackRange": 3,
+    "traits": [],
+    "effect": "",
+    "image": "",
+    "source": "manual",
+    "notes": "GSC Cinemas (Malaysia) version, carrying the cinema's logo. Sold in promotional bundles at selected cinemas, 16 Dec 2026 – 3 Jan 2027, while stocks last. Also awarded to the champion and finalist of the SD05 & SD06 Limited Event. The card number and rarity can't be read in the reveal image.",
+    "sources": [
+      {
+        "label": "@marvelherorush.asia — Avengers: Doomsday cinema promo card (24 Nov 2026)",
+        "url": "https://www.instagram.com/p/DgJoKg1INw1/"
+      },
+      {
+        "label": "@marvelherorush.asia — SD05 & SD06 Limited Event, Doom promo as prize (25 Nov 2026)",
+        "url": "https://www.instagram.com/p/DgKy_c3INBp/"
+      }
+    ]
+  },
+  {
+    "id": "doom26-path-to-revenge-vieshow",
+    "cardNo": "",
+    "set": "DOOM26",
+    "name": "「Path to Revenge」Doctor Doom",
+    "title": "Path to Revenge",
+    "character": "Doctor Doom",
+    "rarity": "",
+    "cardType": "character",
+    "color": "",
+    "level": 5,
+    "power": 2000,
+    "attackRange": 3,
+    "traits": [],
+    "effect": "",
+    "image": "",
+    "source": "manual",
+    "notes": "Vieshow Cinemas (Taiwan) version, carrying the cinema's logo. Sold in promotional bundles at selected cinemas, 16 Dec 2026 – 3 Jan 2027, while stocks last. Also awarded to the champion and finalist of the SD05 & SD06 Limited Event. The card number and rarity can't be read in the reveal image.",
+    "sources": [
+      {
+        "label": "@marvelherorush.asia — Avengers: Doomsday cinema promo card (24 Nov 2026)",
+        "url": "https://www.instagram.com/p/DgJoKg1INw1/"
+      },
+      {
+        "label": "@marvelherorush.asia — SD05 & SD06 Limited Event, Doom promo as prize (25 Nov 2026)",
+        "url": "https://www.instagram.com/p/DgKy_c3INBp/"
+      }
+    ]
+  },
+  {
+    "id": "doom26-path-to-revenge-sm",
+    "cardNo": "",
+    "set": "DOOM26",
+    "name": "「Path to Revenge」Doctor Doom",
+    "title": "Path to Revenge",
+    "character": "Doctor Doom",
+    "rarity": "",
+    "cardType": "character",
+    "color": "",
+    "level": 5,
+    "power": 2000,
+    "attackRange": 3,
+    "traits": [],
+    "effect": "",
+    "image": "",
+    "source": "manual",
+    "notes": "SM Cinemas (Philippines) version, carrying the cinema's logo. Sold in promotional bundles at selected cinemas, 16 Dec 2026 – 3 Jan 2027, while stocks last. Also awarded to the champion and finalist of the SD05 & SD06 Limited Event. The card number and rarity can't be read in the reveal image.",
+    "sources": [
+      {
+        "label": "@marvelherorush.asia — Avengers: Doomsday cinema promo card (24 Nov 2026)",
+        "url": "https://www.instagram.com/p/DgJoKg1INw1/"
+      },
+      {
+        "label": "@marvelherorush.asia — SD05 & SD06 Limited Event, Doom promo as prize (25 Nov 2026)",
+        "url": "https://www.instagram.com/p/DgKy_c3INBp/"
+      }
+    ]
+  },
+  {
+    "id": "tb01-002-tr-gsc",
+    "cardNo": "TB01-002",
+    "set": "TB01",
+    "name": "「Path to Salvation」Doctor Doom",
+    "title": "Path to Salvation",
+    "character": "Doctor Doom",
+    "rarity": "TR",
+    "cardType": "character",
+    "color": "",
+    "level": 3,
+    "power": 3500,
+    "attackRange": 1,
+    "traits": [],
+    "effect": "",
+    "image": "",
+    "source": "manual",
+    "notes": "Limited-edition card for the first 5,000 registered runners of the GSC × Alliance Bank Popcorn Run 2026: Avengers Doomsday (Mitsui Outlet Park KLIA Sepang, 6 Dec 2026), collected with the race pack. It carries the GSC logo. The number and rarity are read from the reveal image (TB01-002 TR). The official list has only TB01-001.",
+    "sources": [
+      {
+        "label": "GSC Cinemas (@gscinemas) — Popcorn Run 2026 card reveal",
+        "url": "https://www.instagram.com/p/DgH6nDhSSQs/"
+      }
+    ]
+  },
+  {
+    "id": "cr26-chaos-revival-sgcc",
+    "cardNo": "",
+    "set": "CR26",
+    "name": "「Chaos Revival」Scarlet Witch",
+    "title": "Chaos Revival",
+    "character": "Scarlet Witch",
+    "rarity": "",
+    "cardType": "character",
+    "color": "",
+    "level": 6,
+    "power": 2500,
+    "attackRange": 4,
+    "traits": [],
+    "effect": "",
+    "image": "",
+    "source": "manual",
+    "notes": "Singapore Comic Con (Singapore, 5–6 Dec 2026) version, carrying the convention's logo. Convention-exclusive, while stocks last. Redeemed by buying 1 starter deck + 3 selected boosters, or 6 selected boosters; limit 3 per person per transaction. (The Singapore Comic Con post gives the show dates as 4–6 Dec.) The card number and rarity can't be read in the reveal image.",
+    "sources": [
+      {
+        "label": "@marvelherorush.asia — Chaos Revival Scarlet Witch convention promo (26 Nov 2026)",
+        "url": "https://www.instagram.com/p/DgNdj4BkvjP/"
+      },
+      {
+        "label": "@marvelherorush.asia — Singapore Comic Con 2026 redemption terms",
+        "url": "https://www.instagram.com/p/DgO488thUVn/"
+      }
+    ]
+  },
+  {
+    "id": "cr26-chaos-revival-amazing-toy-show",
+    "cardNo": "",
+    "set": "CR26",
+    "name": "「Chaos Revival」Scarlet Witch",
+    "title": "Chaos Revival",
+    "character": "Scarlet Witch",
+    "rarity": "",
+    "cardType": "character",
+    "color": "",
+    "level": 6,
+    "power": 2500,
+    "attackRange": 4,
+    "traits": [],
+    "effect": "",
+    "image": "",
+    "source": "manual",
+    "notes": "Amazing Toy Show (Hong Kong, 11–13 Dec 2026) version, carrying the convention's logo. Convention-exclusive, while stocks last. The card number and rarity can't be read in the reveal image.",
+    "sources": [
+      {
+        "label": "@marvelherorush.asia — Chaos Revival Scarlet Witch convention promo (26 Nov 2026)",
+        "url": "https://www.instagram.com/p/DgNdj4BkvjP/"
+      }
+    ]
+  },
+  {
+    "id": "cr26-chaos-revival-comic-fiesta",
+    "cardNo": "",
+    "set": "CR26",
+    "name": "「Chaos Revival」Scarlet Witch",
+    "title": "Chaos Revival",
+    "character": "Scarlet Witch",
+    "rarity": "",
+    "cardType": "character",
+    "color": "",
+    "level": 6,
+    "power": 2500,
+    "attackRange": 4,
+    "traits": [],
+    "effect": "",
+    "image": "",
+    "source": "manual",
+    "notes": "Comic Fiesta (Malaysia, 19–20 Dec 2026) version, carrying the convention's logo. Convention-exclusive, while stocks last. The card number and rarity can't be read in the reveal image.",
+    "sources": [
+      {
+        "label": "@marvelherorush.asia — Chaos Revival Scarlet Witch convention promo (26 Nov 2026)",
+        "url": "https://www.instagram.com/p/DgNdj4BkvjP/"
+      }
+    ]
+  },
+  {
+    "id": "cr26-chaos-revival-taipei-game-show",
+    "cardNo": "",
+    "set": "CR26",
+    "name": "「Chaos Revival」Scarlet Witch",
+    "title": "Chaos Revival",
+    "character": "Scarlet Witch",
+    "rarity": "",
+    "cardType": "character",
+    "color": "",
+    "level": 6,
+    "power": 2500,
+    "attackRange": 4,
+    "traits": [],
+    "effect": "",
+    "image": "",
+    "source": "manual",
+    "notes": "Taipei Game Show (Taiwan, 21–24 Jan 2027) version, carrying the convention's logo. Convention-exclusive, while stocks last. The card number and rarity can't be read in the reveal image.",
+    "sources": [
+      {
+        "label": "@marvelherorush.asia — Chaos Revival Scarlet Witch convention promo (26 Nov 2026)",
+        "url": "https://www.instagram.com/p/DgNdj4BkvjP/"
+      }
+    ]
+  },
+  {
+    "id": "sp01-081-serial-616",
+    "cardNo": "SP01-081",
+    "set": "SP01",
+    "name": "Spider-Man & Mary Jane Rush Point (Serialized /616)",
+    "title": "",
+    "character": "Rush Point",
+    "rarity": "",
+    "cardType": "impact",
+    "color": "",
+    "level": null,
+    "power": null,
+    "attackRange": null,
+    "traits": [],
+    "effect": "",
+    "image": "",
+    "source": "manual",
+    "notes": "Serial-numbered /616 print with the same art as SP01-081 (Spider-Man and Mary Jane in front of his rogues' gallery). It adds a handwritten “With great power comes great responsibility” overlay that the official SEC print doesn't have. Card Fun confirms serialized Spider-Man cards in SP01, and the /616 run is a nod to Earth-616. Rarity unconfirmed; TCGTalk logs a 153/616 pull as SEC.",
+    "sources": [
+      {
+        "label": "Carousell HK — Spider-Man Rush Point numbered xx/616",
+        "url": "https://www.carousell.com.hk/p/marvel-hero-rush-no-25-rush-point-spiderman-1469311716/"
+      },
+      {
+        "label": "@marvelherorush.asia — “One month of SP-01”, mentions Spider-Man and Black Cat serialized cards",
+        "url": "https://www.instagram.com/reel/DfRDa6th0QW/"
+      },
+      {
+        "label": "TCGTalk — Era of Spiders pull rates (serialized 153/616)",
+        "url": "https://tcgtalk.com/guides/marvel-hero-rush-era-of-spiders-pull-rates"
       }
     ]
   }
