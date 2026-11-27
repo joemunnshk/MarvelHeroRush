@@ -1,0 +1,30 @@
+[
+  {
+    "code": "IC26",
+    "name": "Infinity Clash 2026 prizes",
+    "category": "event",
+    "releaseDate": "2026-10-17",
+    "note": "Not an official product code. Groups the prize cards from the Infinity Clash 2026 tournaments (Singapore, Malaysia, Hong Kong, Taipei, Philippines)."
+  },
+  {
+    "code": "GBA26",
+    "name": "Regional Open · Greater Bay Area prizes",
+    "category": "event",
+    "releaseDate": "2026-11-01",
+    "note": "Not an official product code. Prize cards from the Shenzhen Regional Open, 1 Nov 2026."
+  },
+  {
+    "code": "HKCC26",
+    "name": "Comic Con 2026 promos",
+    "category": "event",
+    "releaseDate": "",
+    "note": "Not an official product code. Card Fun's 2026 Comic Con promo Rush Points, numbered HKCC-xxx; some were sold in GEA-graded slabs. Release date and the full checklist are unconfirmed."
+  },
+  {
+    "code": "OFFL",
+    "name": "offLINE collaboration",
+    "category": "event",
+    "releaseDate": "",
+    "note": "Not an official product code. A promo card from a collaboration with offLINE zine. Date unconfirmed."
+  }
+]

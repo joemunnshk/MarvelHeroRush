@@ -1,0 +1,92 @@
+[
+  {
+    "code": "BP01",
+    "name": "The Avengers",
+    "category": "supplement",
+    "releaseDate": "2026-08-03"
+  },
+  {
+    "code": "SD01",
+    "name": "REALITY",
+    "category": "base",
+    "releaseDate": "2026-08-03"
+  },
+  {
+    "code": "SD02",
+    "name": "MIND",
+    "category": "base",
+    "releaseDate": "2026-08-03"
+  },
+  {
+    "code": "SD03",
+    "name": "SPACE",
+    "category": "base",
+    "releaseDate": "2026-08-03"
+  },
+  {
+    "code": "SD04",
+    "name": "TIME",
+    "category": "base",
+    "releaseDate": "2026-08-03"
+  },
+  {
+    "code": "EB01",
+    "name": "Event Pack",
+    "category": "other",
+    "releaseDate": "2026-09-02"
+  },
+  {
+    "code": "PB01-A",
+    "name": "Promotion Pack",
+    "category": "other",
+    "releaseDate": "2026-09-03"
+  },
+  {
+    "code": "PB01-B",
+    "name": "Promotion Pack",
+    "category": "other",
+    "releaseDate": "2026-09-03"
+  },
+  {
+    "code": "TB01",
+    "name": "Treasure Booster",
+    "category": "other",
+    "releaseDate": "2026-09-03"
+  },
+  {
+    "code": "SP01",
+    "name": "Era of Spiders",
+    "category": "supplement",
+    "releaseDate": "2026-09-08"
+  },
+  {
+    "code": "LP01",
+    "name": "Lite Pack",
+    "category": "supplement",
+    "releaseDate": "2026-11-11"
+  },
+  {
+    "code": "PB02",
+    "name": "Promotion Pack",
+    "category": "other",
+    "releaseDate": "2026-11-14"
+  },
+  {
+    "code": "SD05",
+    "name": "SOUL",
+    "category": "base",
+    "releaseDate": "2026-11-14"
+  },
+  {
+    "code": "SD06",
+    "name": "POWER",
+    "category": "base",
+    "releaseDate": "2026-11-14"
+  },
+  {
+    "code": "CB01",
+    "name": "Destined Convergence",
+    "category": "other",
+    "releaseDate": "2026-11-21"
+  }
+]

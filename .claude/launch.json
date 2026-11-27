@@ -1,0 +1,7 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "mhr-web", "runtimeExecutable": "npm", "runtimeArgs": ["run", "dev:web", "--", "--port", "5180", "--strictPort"], "port": 5180 },
+    { "name": "mhr-admin", "runtimeExecutable": "npm", "runtimeArgs": ["run", "dev:admin", "--", "--port", "5181", "--strictPort"], "port": 5181 }
+  ]
+}
