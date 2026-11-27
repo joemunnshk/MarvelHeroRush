@@ -1,0 +1,28 @@
+<!doctype html>
+<meta charset="utf-8" />
+<title>Grab source images</title>
+<style>
+  body { font: 14px system-ui; background: #111; color: #eee; padding: 20px; }
+</style>
+<h1>Saving source images…</h1>
+<pre id="log"></pre>
+<script>
+  // Reads [{name, url}] from the hash and asks the local admin server to
+  // download each one into .image-sources/. Local tool only.
+  const log = (s) => (document.getElementById('log').textContent += s + '\n')
+  ;(async () => {
+    let list = []
+    try {
+      list = JSON.parse(decodeURIComponent(location.hash.slice(1)))
+    } catch {
+      return log('No list in the URL hash.')
+    }
+    for (const { name, url } of list) {
+      const r = await fetch('/api/fetch-source', { method: 'POST', body: JSON.stringify({ name, url }) })
+      const body = await r.json()
+      log(`${name}: ${body.ok ? 'saved ' + body.bytes + ' bytes' : 'FAILED ' + body.error}`)
+    }
+    document.querySelector('h1').textContent = 'Done'
+    history.replaceState(null, '', location.pathname)
+  })()
+</script>

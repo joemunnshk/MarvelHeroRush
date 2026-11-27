@@ -34,6 +34,10 @@ Add and edit them in the admin app, and give every card a source link.
 Official cards can't be edited in the admin (sync would overwrite the changes), except for their notes and sources.
 To record a stamped or alternate print of an official card, open it and use **"Copy as a new hand-entered variant"**.
 
+**Images for hand-entered cards.** Upload them in the admin app, or crop them from announcement posts. With the admin app
+running, `http://localhost:5181/grab.html#[{"name":"…","url":"https://…"}]` downloads full-size source images into
+`.image-sources/` (ignored by git), ready to crop. Photos taken from seller listings say so in the card's notes.
+
 ## Hosting
 
 The site is a plain static build with no server, so any static host works:

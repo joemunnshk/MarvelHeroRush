@@ -3,3 +3,6 @@ dist/
 .DS_Store
 *.log
 .claude/settings.local.json
+.image-sources/
+apps/admin/public/_crops/
+apps/admin/public/_src/
