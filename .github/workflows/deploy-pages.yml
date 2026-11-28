@@ -1,9 +1,16 @@
-# Optional: GitHub Pages hosting. Runs only when started by hand (Actions tab →
-# "Deploy to GitHub Pages" → Run workflow), so it does nothing until you choose
-# GitHub Pages. To deploy on every push instead, add:  push: { branches: [main] }
+# GitHub Pages hosting, same setup as FRC: rebuilds and republishes the site on
+# every push to main that touches the site, and can also be run by hand from the
+# Actions tab. This repo's Pages site is its own; it doesn't touch FRC's.
 name: Deploy to GitHub Pages
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - apps/web/**
+      - package.json
+      - package-lock.json
+      - .github/workflows/deploy-pages.yml
   workflow_dispatch:
 
 permissions:

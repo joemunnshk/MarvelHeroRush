@@ -53,8 +53,9 @@ Ready-made config is already in the repo for the common hosts:
 - **Netlify:** `netlify.toml`. Connect the repo and it deploys.
 - **Vercel:** `vercel.json`. Import the repo and it deploys.
 - **Cloudflare Pages:** enter the build command and output folder above in the dashboard.
-- **GitHub Pages:** `.github/workflows/deploy-pages.yml`. In the repo, go to Settings → Pages → Source: GitHub Actions, then run the
-  workflow from the Actions tab. It builds for `https://<user>.github.io/<repo>/`.
+- **GitHub Pages (in use, like FRC):** `.github/workflows/deploy-pages.yml` rebuilds and publishes the site on every push to
+  `main` that changes the site (it can also be run by hand from the Actions tab). The repo's Settings → Pages → Source is set to
+  GitHub Actions. It builds for `https://<user>.github.io/<repo>/`.
 - **Your own server / S3 / anything else:** upload the contents of `apps/web/dist`.
 
 Card pages use normal URLs (`/cards/bp01-001-sec`). Every host above is set up to serve `index.html` for those URLs,
