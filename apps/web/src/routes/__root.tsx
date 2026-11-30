@@ -5,7 +5,7 @@ export const Route = createRootRoute({
   component: RootLayout,
   notFoundComponent: () => (
     <div className="empty">
-      <p>That page doesn’t exist.</p>
+      <p>That page doesn't exist.</p>
       <Link to="/">Back to all cards</Link>
     </div>
   ),
@@ -36,7 +36,7 @@ function RootLayout() {
           {cards.length} cards · {sets.length} sets
         </span>
         <span>
-          Unofficial fan database. Marvel Hero Rush is a trademark of its owners; card images and text © Marvel and
+          Unofficial fan database. Marvel Hero Rush is a trademark of its owners. Card images and text are © Marvel and
           Card Fun.
         </span>
       </footer>

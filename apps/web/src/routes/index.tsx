@@ -75,8 +75,7 @@ function CardsPage() {
       <section className="hero">
         <h1>Every Marvel Hero Rush card</h1>
         <p>
-          All {cards.length} prints across {sets.length} releases — every set, rarity and parallel, searchable by name,
-          number, trait or effect text.
+          All {cards.length} prints from {sets.length} releases. Search them by name, number, trait or effect text.
         </p>
       </section>
 

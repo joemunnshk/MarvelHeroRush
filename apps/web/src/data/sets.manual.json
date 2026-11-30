@@ -4,48 +4,48 @@
     "name": "Infinity Clash 2026 prizes",
     "category": "event",
     "releaseDate": "2026-10-17",
-    "note": "Not an official product code. Groups the prize cards from the Infinity Clash 2026 tournaments (Singapore, Malaysia, Hong Kong, Taipei, Philippines)."
+    "note": "Not an official product code. It groups the prize cards from the Infinity Clash 2026 tournaments in Singapore, Malaysia, Hong Kong, Taipei and the Philippines."
   },
   {
     "code": "GBA26",
     "name": "Regional Open · Greater Bay Area prizes",
     "category": "event",
     "releaseDate": "2026-11-01",
-    "note": "Not an official product code. Prize cards from the Shenzhen Regional Open, 1 Nov 2026."
+    "note": "Not an official product code. Prize cards from the Shenzhen Regional Open on 1 Nov 2026."
   },
   {
     "code": "OFFL",
     "name": "offLINE collaboration",
     "category": "event",
     "releaseDate": "",
-    "note": "Not an official product code. A promo card from a collaboration with offLINE zine. Date unconfirmed."
+    "note": "Not an official product code. A promo card from a collaboration with offLINE zine. The date is unconfirmed."
   },
   {
     "code": "HKCC26",
     "name": "Hong Kong Comic Con 2026 · GEA blind packs",
     "category": "event",
     "releaseDate": "2026-05-29",
-    "note": "Not an official product code. Rush Points numbered HKCC-xxx, sold graded in event-exclusive GEA slabs from blind packs at Hong Kong Comic Con (29–31 May 2026). Some numbers also come as serial-numbered Limited 50 prints. GEA has not published a checklist, so this lists only the prints seen so far."
+    "note": "Not an official product code. Rush Points numbered HKCC-001 and up, sold graded in GEA slabs from blind packs at Hong Kong Comic Con, 29 to 31 May 2026. Some numbers also come as serial-numbered Limited 50 prints. GEA has not published a checklist, so this lists only the prints seen so far."
   },
   {
     "code": "DOOM26",
     "name": "Avengers: Doomsday promos",
     "category": "event",
     "releaseDate": "2026-12-16",
-    "note": "Not an official product code. 「Path to Revenge」Doctor Doom (one version per cinema chain, 16 Dec 2026 – 3 Jan 2027) and the GSC Popcorn Run's 「Path to Salvation」Doctor Doom."
+    "note": "Not an official product code. It holds 「Path to Revenge」Doctor Doom, with one version per cinema chain on sale from 16 Dec 2026 to 3 Jan 2027, and the GSC Popcorn Run's 「Path to Salvation」Doctor Doom."
   },
   {
     "code": "CR26",
     "name": "Chaos Revival convention promos",
     "category": "event",
     "releaseDate": "2026-12-05",
-    "note": "Not an official product code. 「Chaos Revival」Scarlet Witch, one version per convention, Dec 2026 – Jan 2027."
+    "note": "Not an official product code. 「Chaos Revival」Scarlet Witch, with one version per convention, from Dec 2026 to Jan 2027."
   },
   {
     "code": "BP02",
     "name": "Doomsday",
     "category": "supplement",
     "releaseDate": "",
-    "note": "Announced second booster set. Retailers list release dates from 16 Dec 2026 to 15 Jan 2027 and disagree on the card count. No cards revealed yet; `npm run sync` will replace this entry once Card Fun publishes it."
+    "note": "Announced second booster set. Retailers list release dates between 16 Dec 2026 and 15 Jan 2027, and they disagree on the card count. Card Fun has not revealed any cards yet. Running `npm run sync` replaces this entry once Card Fun publishes the set."
   }
 ]

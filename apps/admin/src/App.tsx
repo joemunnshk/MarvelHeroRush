@@ -273,7 +273,7 @@ export default function App() {
                         ))}
                       </select>
                     </Field>
-                    <Field label="Card number (blank if unnumbered)">
+                    <Field label="Card number, blank if unnumbered">
                       <input value={draft.cardNo} onChange={(e) => update({ cardNo: e.target.value.toUpperCase() })} />
                     </Field>
                     <Field label="Rarity">
@@ -299,7 +299,7 @@ export default function App() {
                     </Field>
                   ) : (
                     <div className="grid">
-                      <Field label="Epithet (the 「bracketed」 part)">
+                      <Field label="Epithet, the part in 「brackets」">
                         <input value={draft.title} onChange={(e) => update({ title: e.target.value })} />
                       </Field>
                       <Field label="Character">
@@ -328,7 +328,7 @@ export default function App() {
 
                   {draft.cardType !== 'impact' && (
                     <>
-                      <Field label="Traits (separate with /)">
+                      <Field label="Traits, separated by a slash">
                         <input
                           value={draft.traits.join('/')}
                           onChange={(e) =>
@@ -350,7 +350,7 @@ export default function App() {
                   </Field>
                 </fieldset>
 
-                <Field label="Notes (shown on the card page)">
+                <Field label="Notes, shown on the card page">
                   <textarea rows={3} value={draft.notes} onChange={(e) => update({ notes: e.target.value })} />
                 </Field>
 
@@ -387,7 +387,7 @@ export default function App() {
                       Delete
                     </button>
                   )}
-                  <span className="hint">Then press “Save to site”.</span>
+                  <span className="hint">Then press "Save to site".</span>
                 </div>
               </div>
             )}
@@ -430,8 +430,8 @@ function SetsEditor({
   return (
     <div className="sets-editor">
       <p className="hint">
-        Groupings for cards with no official product — event prizes, collabs, store promos. Official sets ({officialCodes.join(', ')})
-        come from the sync and aren't edited here.
+        Groupings for cards with no official product, such as event prizes, collaboration cards and store promos. The sync
+        supplies the official sets, which are {officialCodes.join(', ')}. This page can't edit them.
       </p>
       {sets.map((s, i) => (
         <div className="set-card" key={i}>
@@ -442,7 +442,7 @@ function SetsEditor({
             <Field label="Name">
               <input value={s.name} onChange={(e) => edit(i, { name: e.target.value })} />
             </Field>
-            <Field label="Date (YYYY-MM-DD, blank if unknown)">
+            <Field label="Date as YYYY-MM-DD, blank if unknown">
               <input value={s.releaseDate} onChange={(e) => edit(i, { releaseDate: e.target.value })} />
             </Field>
           </div>
