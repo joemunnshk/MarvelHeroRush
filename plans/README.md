@@ -1,0 +1,16 @@
+# Unslop fix plans
+
+Audit of the Hero Rush Index at commit `4224e8a`, against canon `public-2026.11.06-1`. Provenance is in `_provenance.md`.
+
+Run a plan with `unslop execute plans/NNN-name.md`. Plans that change design tokens go first, because the others read those tokens.
+
+| Order | Plan | Flags | Status | Executed at |
+|---|---|---|---|---|
+| 1 | `001-rarity-badge-tokens-and-contrast.md` | TOUCHES-DS | open | |
+| 2 | `002-drop-monospace.md` | TOUCHES-DS | open | |
+| 3 | `003-text-scale-and-muted-roles.md` | TOUCHES-DS | open | |
+| 4 | `004-remove-decoration.md` | | open | |
+| 5 | `006-service-notes.md` | | open | |
+| 6 | `007-touch-targets-and-motion.md` | | open | |
+| 7 | `005-invented-logo.md` | | open: header mark only, favicon kept by owner decision | |
+| 8 | `008-tracked-capital-labels.md` | REQUIRES-APPROVAL | waiting for the style decision | |
