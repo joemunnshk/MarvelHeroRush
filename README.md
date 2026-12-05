@@ -59,8 +59,10 @@ The repo has config files for these hosts:
   source from GitHub Actions. The build is for `https://<user>.github.io/<repo>/`.
 - Any other server or bucket needs only the contents of `apps/web/dist`.
 
-Card pages use normal URLs, such as `/cards/bp01-001-sec`. Every host above serves `index.html` for those URLs. The build
-also writes a copy called `404.html` for hosts without rewrite rules.
+Card pages use normal URLs, such as `/cards/bp01-001-sec`. After the build, `scripts/static-pages.mjs` in `apps/web` writes
+a copy of `index.html` for every card and for `/sets`, each with its own title, description and preview image. Static hosts
+then answer those URLs with status 200. It also writes `404.html` for any other URL. Set `SITE_ORIGIN` when building to
+give link previews an absolute image URL. The GitHub Pages workflow sets it.
 
 To serve the site from a sub-path instead of the root of a domain, build it with `BASE_PATH=/sub-path/ npm run build:web`.
 

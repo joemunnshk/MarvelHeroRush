@@ -46,6 +46,6 @@
     "name": "Doomsday",
     "category": "supplement",
     "releaseDate": "",
-    "note": "Announced second booster set. Retailers list release dates between 16 Dec 2026 and 15 Jan 2027, and they disagree on the card count. Card Fun has not revealed any cards yet. Running `npm run sync` replaces this entry once Card Fun publishes the set."
+    "note": "Announced second booster set. Retailers list release dates between 16 Dec 2026 and 15 Jan 2027, and they disagree on the card count. Card Fun has not revealed any cards yet. This entry will be replaced by the official set list once Card Fun publishes it."
   }
 ]

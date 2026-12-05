@@ -16,7 +16,6 @@ function RootLayout() {
     <>
       <header className="site-header">
         <Link to="/" className="brand">
-          <span className="brand-mark" aria-hidden="true" />
           <span className="brand-name">
             Hero Rush <em>Index</em>
           </span>

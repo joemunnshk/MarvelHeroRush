@@ -35,6 +35,7 @@ jobs:
       - run: npm run build:web
         env:
           BASE_PATH: /${{ github.event.repository.name }}/
+          SITE_ORIGIN: https://${{ github.repository_owner }}.github.io
       - uses: actions/upload-pages-artifact@v3
         with:
           path: apps/web/dist

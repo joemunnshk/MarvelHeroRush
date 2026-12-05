@@ -1,5 +1,6 @@
 import { createFileRoute, Link, notFound, useNavigate } from '@tanstack/react-router'
 import { useEffect } from 'react'
+import { usePageTitle } from '../lib/title'
 import { cards, getSet, imageUrl, printsOf, cardTypeLabel, isRushPoint, cardNumber, SET_CATEGORY_LABELS, formatDate, type Card } from '../lib/cards'
 
 export const Route = createFileRoute('/cards/$cardId')({
@@ -17,6 +18,7 @@ function CardPage() {
   const set = getSet(card.set)
   const prints = printsOf(card)
   const src = imageUrl(card)
+  usePageTitle(`${card.name} ${cardNumber(card)}${card.rarity ? ` ${card.rarity}` : ''}`)
 
   useEffect(() => {
     function onKey(e: KeyboardEvent) {
@@ -101,7 +103,10 @@ function CardPage() {
               <ul>
                 {prints.map((p) => (
                   <li key={p.id}>
-                    <Link to="/cards/$cardId" params={{ cardId: p.id }} className={p.id === card.id ? 'current' : ''}>
+                    <Link to="/cards/$cardId" params={{ cardId: p.id }} className={p.id === card.id ? 'current' : ''}
+                      aria-label={`${p.rarity || 'Unrated'} print${p.id === card.id ? ' (this card)' : ''}`}
+                      aria-current={p.id === card.id ? 'page' : undefined}
+                    >
                       {p.image && <img src={imageUrl(p)} alt="" loading="lazy" />}
                       <span className={`rarity rarity-${p.rarity.toLowerCase()}`}>{p.rarity}</span>
                     </Link>

@@ -1,6 +1,7 @@
 import { createFileRoute, useNavigate } from '@tanstack/react-router'
 import { useMemo, useState, useEffect } from 'react'
-import { cards, sets, setLabel, RARITIES, COLORS, type Card } from '../lib/cards'
+import { cards, sets, getSet, setLabel, RARITIES, COLORS, type Card } from '../lib/cards'
+import { usePageTitle } from '../lib/title'
 import { CardTile } from '../components/CardTile'
 
 interface Filters {
@@ -36,29 +37,73 @@ function matches(card: Card, f: Filters, needle: string): boolean {
   if (f.level !== undefined && card.level !== f.level) return false
   if (f.source && card.source !== f.source) return false
   if (needle) {
-    const hay = `${card.name} ${card.cardNo} ${card.traits.join(' ')} ${card.effect}`.toLowerCase()
-    if (!needle.split(/\s+/).every((w) => hay.includes(w))) return false
+    if (!needle.split(/\s+/).every((w) => searchText(card).includes(w))) return false
   }
   return true
 }
 
 const PAGE = 120
 
+// Everything a search can match: name, number, traits, effect, notes, and the set's code and name.
+const searchCache = new Map<string, string>()
+function searchText(card: Card): string {
+  let text = searchCache.get(card.id)
+  if (text === undefined) {
+    const set = getSet(card.set)
+    text = [card.name, card.cardNo, card.traits.join(' '), card.effect, card.notes, card.set, set?.name ?? '']
+      .join(' ')
+      .toLowerCase()
+    searchCache.set(card.id, text)
+  }
+  return text
+}
+
+// Remembers how many cards were shown for each search, so Back from a card page returns to the same spot.
+const shownKey = (search: string) => `shown:${search}`
+function readShown(): number {
+  try {
+    return Number(sessionStorage.getItem(shownKey(location.search))) || PAGE
+  } catch {
+    return PAGE
+  }
+}
+
 function CardsPage() {
   const filters = Route.useSearch()
   const navigate = useNavigate({ from: '/' })
   const [query, setQuery] = useState(filters.q ?? '')
-  const [shown, setShown] = useState(PAGE)
+  const [shown, setShown] = useState(readShown)
+  usePageTitle(filters.set ? setLabel(filters.set) : undefined)
+
+  // When the URL's search changes from outside the box (the Cards link, Back, a trait link), show it in the box.
+  const [lastUrlQuery, setLastUrlQuery] = useState(filters.q ?? '')
+  if ((filters.q ?? '') !== lastUrlQuery) {
+    setLastUrlQuery(filters.q ?? '')
+    setQuery(filters.q ?? '')
+  }
 
   // Debounce typing into the URL so every keystroke isn't a history entry.
   useEffect(() => {
     const t = setTimeout(() => {
-      if ((filters.q ?? '') !== query) navigate({ search: (s) => ({ ...s, q: query || undefined }), replace: true })
+      const q = query.trim()
+      if ((filters.q ?? '') !== q) navigate({ search: (s) => ({ ...s, q: q || undefined }), replace: true })
     }, 200)
     return () => clearTimeout(t)
   }, [query, filters.q, navigate])
 
-  useEffect(() => setShown(PAGE), [filters])
+  const searchKey = JSON.stringify(filters)
+  const [lastKey, setLastKey] = useState(searchKey)
+  if (searchKey !== lastKey) {
+    setLastKey(searchKey)
+    setShown(PAGE)
+  }
+  useEffect(() => {
+    try {
+      sessionStorage.setItem(shownKey(location.search), String(shown))
+    } catch {
+      // Storage can be unavailable in private windows; the list then starts at the first page.
+    }
+  }, [shown, searchKey])
 
   const results = useMemo(() => {
     const needle = (filters.q ?? '').trim().toLowerCase()
@@ -68,14 +113,14 @@ function CardsPage() {
   const set = (patch: Partial<Filters>) => navigate({ search: (s) => ({ ...s, ...patch }) })
   const active = Object.entries(filters).filter(([k, v]) => k !== 'q' && v !== undefined).length + (filters.q ? 1 : 0)
   const presentRarities = RARITIES.filter((r) => cards.some((c) => c.rarity === r))
-  const levels = [...new Set(cards.map((c) => c.level).filter((l): l is number => l !== null))].sort()
+  const levels = [...new Set(cards.map((c) => c.level).filter((l): l is number => l !== null))].sort((a, b) => a - b)
 
   return (
     <div className="cards-page">
       <section className="hero">
         <h1>Every Marvel Hero Rush card</h1>
         <p>
-          All {cards.length} prints from {sets.length} releases. Search them by name, number, trait or effect text.
+          All {cards.length} prints from {sets.length} sets. Search them by name, number, trait, effect or set.
         </p>
       </section>
 
@@ -83,7 +128,7 @@ function CardsPage() {
         <input
           className="search"
           type="search"
-          placeholder="Search name, number, trait or effect…"
+          placeholder="Search name, number, trait, effect or set"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           aria-label="Search cards"
@@ -142,26 +187,30 @@ function CardsPage() {
               </option>
             ))}
           </select>
-          {active > 0 && (
-            <button
-              className="clear"
-              onClick={() => {
-                setQuery('')
-                navigate({ search: {} })
-              }}
-            >
-              Clear
-            </button>
-          )}
+          <button
+            className="clear"
+            disabled={active === 0}
+            onClick={() => {
+              setQuery('')
+              navigate({ search: {} })
+            }}
+          >
+            Clear
+          </button>
         </div>
       </div>
 
       <p className="result-count">
         {results.length === cards.length ? `${cards.length} cards` : `${results.length} of ${cards.length} cards`}
       </p>
+      {filters.set && getSet(filters.set)?.note && <p className="set-note">{getSet(filters.set)?.note}</p>}
 
       {results.length === 0 ? (
-        <div className="empty">No cards match those filters.</div>
+        <div className="empty">
+          {filters.set && !cards.some((c) => c.set === filters.set)
+            ? `No ${setLabel(filters.set)} cards have been revealed yet.`
+            : 'No cards match those filters.'}
+        </div>
       ) : (
         <>
           <ul className="card-grid">
